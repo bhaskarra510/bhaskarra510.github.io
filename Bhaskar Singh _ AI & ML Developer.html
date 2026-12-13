@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<!-- saved from url=(0093)file:///C:/Users/bhask/Downloads/bhaskar_portfolio_website%20(1)/bhaskar_portfolio/index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bhaskar Singh — B.Tech CSE (AI &amp; ML) student, Python developer and aspiring software engineer.">
+  <title>Bhaskar Singh | AI &amp; ML Developer</title>
+  <style>
+    :root {
+      --bg: #080b14; --panel: #101626; --panel2: #141d30; --text: #edf2ff;
+      --muted: #a5b0c7; --accent: #7c9cff; --accent2: #54e0c1;
+      --line: rgba(174,190,225,.14); --shadow: 0 18px 55px rgba(0,0,0,.28);
+    }
+    * { box-sizing: border-box; scroll-behavior: smooth; }
+    body { margin: 0; font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif;
+      color: var(--text); background: radial-gradient(ellipse at 80% 0%, #17254a 0, transparent 38%), var(--bg); line-height: 1.65; }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1100px, 90%); margin: auto; }
+    header { position: sticky; top: 0; z-index: 10; backdrop-filter: blur(16px); background: rgba(8,11,20,.82); border-bottom: 1px solid var(--line); }
+    nav { min-height: 70px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .logo { font-weight: 800; letter-spacing: .4px; font-size: 1.1rem; }
+    .logo span { color: var(--accent); }
+    .nav-links { display: flex; gap: 22px; align-items: center; color: var(--muted); font-size: .92rem; }
+    .nav-links a:hover { color: var(--text); }
+    .menu-btn { display: none; border: 1px solid var(--line); background: var(--panel); color: var(--text); padding: 8px 12px; border-radius: 9px; }
+    section { padding: 82px 0; }
+    .hero { min-height: 630px; display: grid; grid-template-columns: 1.35fr .65fr; align-items: center; gap: 55px; padding-top: 70px; }
+    .eyebrow { color: var(--accent2); font-size: .82rem; font-weight: 750; letter-spacing: 2px; text-transform: uppercase; }
+    h1 { font-size: clamp(2.8rem, 7vw, 5.3rem); line-height: 1.05; margin: 15px 0 20px; letter-spacing: -2px; }
+    h1 span { color: var(--accent); }
+    .hero p { color: var(--muted); font-size: 1.08rem; max-width: 650px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 13px; margin-top: 28px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 12px 19px; border-radius: 11px; font-weight: 700; border: 1px solid var(--line); transition: .2s; }
+    .btn.primary { background: linear-gradient(120deg, #7896ff, #6578e8); color: #07101f; border: 0; }
+    .btn:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+    .photo-wrap { justify-self: center; width: min(290px, 75vw); aspect-ratio: 1; padding: 9px; border-radius: 32px; background: linear-gradient(145deg, var(--accent), var(--accent2)); transform: rotate(3deg); box-shadow: 0 25px 80px rgba(84,120,255,.2); }
+    .photo { width: 100%; height: 100%; border-radius: 25px; object-fit: cover; background: #18233b; transform: rotate(-3deg); display: block; }
+    .photo-note { text-align: center; color: var(--muted); font-size: .78rem; margin-top: 18px; }
+    .section-head { margin-bottom: 30px; }
+    .section-head h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); margin: 5px 0; letter-spacing: -.8px; }
+    .section-head p, .muted { color: var(--muted); }
+    .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .card { background: linear-gradient(145deg, rgba(20,29,48,.94), rgba(13,19,33,.96)); border: 1px solid var(--line); border-radius: 18px; padding: 23px; box-shadow: var(--shadow); }
+    .card h3 { margin: 0 0 8px; font-size: 1.12rem; }
+    .card p { margin: 0; color: var(--muted); }
+    .tags { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 17px; }
+    .tag { font-size: .82rem; color: #cbd7f4; background: rgba(124,156,255,.1); border: 1px solid rgba(124,156,255,.2); padding: 6px 10px; border-radius: 999px; }
+    .skill-group { margin-bottom: 18px; }
+    .skill-group h3 { color: var(--accent2); font-size: .98rem; margin-bottom: 10px; }
+    .timeline { border-left: 1px solid rgba(124,156,255,.45); margin-left: 8px; padding-left: 24px; }
+    .timeline-item { position: relative; margin-bottom: 24px; }
+    .timeline-item::before { content: ""; position: absolute; left: -30px; top: 8px; width: 10px; height: 10px; border-radius: 50%; background: var(--accent2); box-shadow: 0 0 0 5px rgba(84,224,193,.1); }
+    .timeline-item h3 { margin: 0; }
+    .timeline-item p { margin: 4px 0 0; color: var(--muted); }
+    .contact-box { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; }
+    .contact-links { display: flex; flex-wrap: wrap; gap: 12px; }
+    footer { border-top: 1px solid var(--line); padding: 25px 0; color: var(--muted); text-align: center; font-size: .88rem; }
+    .small { font-size: .86rem; }
+    @media (max-width: 760px) {
+      .hero { grid-template-columns: 1fr; text-align: center; gap: 35px; padding-top: 55px; }
+      .hero p { margin-inline: auto; } .actions, .contact-links { justify-content: center; }
+      .photo-wrap { grid-row: 1; width: 210px; }
+      .grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; position: absolute; top: 70px; left: 0; right: 0; padding: 18px 5%; background: #0c1220; border-bottom: 1px solid var(--line); flex-direction: column; align-items: flex-start; }
+      .nav-links.open { display: flex; } .menu-btn { display: block; }
+      section { padding: 62px 0; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <nav class="container">
+    <a class="logo" href="file:///C:/Users/bhask/Downloads/bhaskar_portfolio_website%20(1)/bhaskar_portfolio/index.html#home">Bhaskar<span>.</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">Menu</button>
+    <div class="nav-links" id="navLinks">
+      <a href="file:///C:/Users/bhask/Downloads/bhaskar_portfolio_website%20(1)/bhaskar_portfolio/index.html#about">About</a><a href="file:///C:/Users/bhask/Downloads/bhaskar_portfolio_website%20(1)/bhaskar_portfolio/index.html#skills">Skills</a><a href="file:///C:/Users/bhask/Downloads/bhaskar_portfolio_website%20(1)/bhaskar_portfolio/index.html#projects">Projects</a>
+      <a href="file:///C:/Users/bhask/Downloads/bhaskar_portfolio_website%20(1)/bhaskar_portfolio/index.html#education">Education</a><a href="file:///C:/Users/bhask/Downloads/bhaskar_portfolio_website%20(1)/bhaskar_portfolio/index.html#certificates">Certificates</a><a href="file:///C:/Users/bhask/Downloads/bhaskar_portfolio_website%20(1)/bhaskar_portfolio/index.html#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="container hero" id="home">
+    <div>
+      <div class="eyebrow">B.Tech CSE · Artificial Intelligence &amp; Machine Learning</div>
+      <h1>Hi, I'm <span>Bhaskar Singh.</span></h1>
+      <p>I'm an aspiring software engineer and AI/ML enthusiast focused on Python, data analysis and machine learning. I enjoy building practical projects and continuously improving my development skills.</p>
+      <div class="actions">
+        <a class="btn primary" href="file:///C:/Users/bhask/Downloads/bhaskar_portfolio_website%20(1)/bhaskar_portfolio/index.html#projects">Explore my work</a>
+        <a class="btn" href="file:///C:/Users/bhask/Downloads/bhaskar_portfolio_website%20(1)/bhaskar_portfolio/index.html#contact">Get in touch</a>
+        <a class="btn" href="file:///C:/Users/bhask/Downloads/bhaskar_portfolio_website%20(1)/bhaskar_portfolio/assets/Bhaskar_Singh_Resume.pdf" download="">Download résumé</a>
+      </div>
+      <p class="small">Samastipur, Bihar, India · Open to internships and entry-level opportunities</p>
+    </div>
+    <div>
+      <div class="photo-wrap" style="background: linear-gradient(145deg, rgb(120, 150, 255), rgb(84, 224, 193));"><div style="height:100%;display:grid;place-items:center;color:#08101d;font-size:5rem;font-weight:800;transform:rotate(-3deg)">BS</div></div>
+      <div class="photo-note">Add your photo as <strong>assets/profile.jpg</strong></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="section-head"><div class="eyebrow">A little about me</div><h2>About Me</h2></div>
+      <div class="card">
+        <p>I'm pursuing a Bachelor of Technology in Computer Science and Engineering with a specialization in Artificial Intelligence &amp; Machine Learning at Government Engineering College, Samastipur. I am interested in software development, Python programming, machine learning and solving real-world problems through technology.</p>
+        <div class="tags"><span class="tag">CGPA: 7.46</span><span class="tag">Graduation: 2027</span><span class="tag">Udaan Club Member</span><span class="tag">Python</span><span class="tag">AI &amp; ML</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="container">
+      <div class="section-head"><div class="eyebrow">What I work with</div><h2>Technical Skills</h2><p>Tools and technologies I have studied or used in my learning projects.</p></div>
+      <div class="grid">
+        <div class="card skill-group"><h3>Programming</h3><div class="tags"><span class="tag">Python</span><span class="tag">C</span><span class="tag">C++</span></div></div>
+        <div class="card skill-group"><h3>AI &amp; Machine Learning</h3><div class="tags"><span class="tag">Machine Learning</span><span class="tag">NLP</span><span class="tag">Data Analysis</span></div></div>
+        <div class="card skill-group"><h3>Python Libraries</h3><div class="tags"><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">NLTK</span><span class="tag">Scikit-learn</span><span class="tag">Matplotlib</span><span class="tag">Seaborn</span></div></div>
+        <div class="card skill-group"><h3>Tools &amp; Networking</h3><div class="tags"><span class="tag">VS Code</span><span class="tag">GitHub</span><span class="tag">CCNA Fundamentals</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="container">
+      <div class="section-head"><div class="eyebrow">Selected work</div><h2>Projects</h2><p>Academic and learning projects. Add repository links and demos when they are published.</p></div>
+      <div class="grid">
+        <article class="card">
+          <h3>Twitter Sentiment Analysis</h3>
+          <p>A natural language processing project that analyses tweet text and classifies sentiment. The project explores text preprocessing, feature extraction and machine-learning classification.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">NLTK</span><span class="tag">Scikit-learn</span></div>
+          <p class="small" style="margin-top:16px">Project status: In development</p>
+        </article>
+        <article class="card">
+          <h3>AI-Based Customized Time Slot Delivery</h3>
+          <p>An AI-focused project concept for supporting customized delivery time-slot planning and improving the delivery experience.</p>
+          <div class="tags"><span class="tag">Artificial Intelligence</span><span class="tag">Python</span><span class="tag">Academic Project</span></div>
+        </article>
+        <article class="card">
+          <h3>Credit Card Fraud Detection</h3>
+          <p>A machine-learning project focused on identifying potentially fraudulent card transactions from transaction data.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">Machine Learning</span><span class="tag">Classification</span></div>
+          <p class="small" style="margin-top:16px">Project status: Learning / development</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="container">
+      <div class="section-head"><div class="eyebrow">Academic background</div><h2>Education</h2></div>
+      <div class="card timeline">
+        <div class="timeline-item"><h3>B.Tech — Computer Science &amp; Engineering (AI &amp; ML)</h3><p>Government Engineering College, Samastipur · 2023–2027</p><p>Current CGPA: 7.46</p></div>
+        <div class="timeline-item"><h3>Class XII — CBSE</h3><p>2022 · 345 marks</p></div>
+        <div class="timeline-item"><h3>Class X — CBSE</h3><p>2020 · 396 marks</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="certificates">
+    <div class="container">
+      <div class="section-head"><div class="eyebrow">Learning &amp; development</div><h2>Certifications</h2></div>
+      <div class="grid">
+        <div class="card"><h3>Cisco — Python Programming</h3><p>Programming fundamentals using Python.</p></div>
+        <div class="card"><h3>Cisco — CCNA: Introduction to Networks</h3><p>Networking fundamentals and core concepts.</p></div>
+        <div class="card"><h3>Cisco — CCNA: Switching, Routing &amp; Wireless Essentials</h3><p>Switching and routing concepts.</p></div>
+        <div class="card"><h3>Cisco — Enterprise Networking, Security &amp; Automation</h3><p>Enterprise networking and security concepts.</p></div>
+        <div class="card"><h3>NPTEL — Soft Skill Development</h3><p>Professional and communication skills.</p></div>
+        <div class="card"><h3>NPTEL — Introduction to Operating Systems</h3><p>Operating-system concepts and fundamentals.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="card contact-box">
+        <div><div class="eyebrow">Let's connect</div><h2 style="margin:6px 0">Contact Me</h2><p class="muted">I'm interested in internships, entry-level roles and meaningful project collaborations.</p>
+          <p><strong>Email:</strong> <a href="mailto:bhaskarsingh7256@gmail.com">bhaskarsingh7256@gmail.com</a><br><strong>Phone:</strong> <a href="tel:+918789352842">+91 8789352842</a></p>
+        </div>
+        <div class="contact-links">
+          <a class="btn primary" href="https://github.com/bhaskarra510" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/bhaskar-singh-b73573297/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="mailto:bhaskarsingh7256@gmail.com">Email me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="container">© <span id="year">2026</span> Bhaskar Singh · Built with HTML, CSS &amp; JavaScript.</div></footer>
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+  const menuBtn = document.getElementById("menuBtn");
+  const navLinks = document.getElementById("navLinks");
+  menuBtn.addEventListener("click", () => navLinks.classList.toggle("open"));
+  navLinks.querySelectorAll("a").forEach(link => link.addEventListener("click", () => navLinks.classList.remove("open")));
+</script>
+
+
+</body></html>
